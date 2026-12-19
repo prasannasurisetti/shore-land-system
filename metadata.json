@@ -1,0 +1,6 @@
+{
+  "name": "SHORE - National Land Acquisition System",
+  "description": "National Land Acquisition & End-to-End Lifecycle Management System for SHORE Hackathon 2026",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
